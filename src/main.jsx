@@ -252,8 +252,8 @@ function HomePage() {
     <main className="home-page">
       <img
         className="hero-image"
-        src="/iceland.png"
-        alt="William and Marlaina together in front of a waterfall in Iceland"
+        src="/hero.jpg"
+        alt="William and Marlaina standing together on a rock in a wooded creek"
       />
       <div className="hero-overlay" />
       <div className="hero-content">

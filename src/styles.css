@@ -44,10 +44,7 @@ a {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
-  background:
-    linear-gradient(rgba(116, 88, 54, 0.05) 1px, transparent 1px),
-    #f4f0e8;
-  background-size: 100% 28px;
+  background: #f4f0e8;
 }
 
 .site-header {
@@ -157,7 +154,7 @@ a {
 
 .hero-image {
   object-fit: cover;
-  object-position: center 78%;
+  object-position: center 52%;
 }
 
 .hero-overlay {
@@ -1146,7 +1143,7 @@ footer p {
   }
 
   .hero-image {
-    object-position: center 70%;
+    object-position: 47% 52%;
   }
 
   .hero-copy h1 {
